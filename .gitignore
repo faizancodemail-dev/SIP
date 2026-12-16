@@ -1,0 +1,9 @@
+# Raw & processed climate / fire datasets (too large for GitHub)
+dateset/
+data/
+
+# Python cache & local IDE settings
+__pycache__/
+*.py[cod]
+.vscode/
+.ipynb_checkpoints/
